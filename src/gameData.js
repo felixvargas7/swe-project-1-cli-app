@@ -2,6 +2,7 @@
 
 
 // First draft of code
+const prompt  = require("prompt-sync")();
 
 const possibleMoves = ["rock", "paper", "scissors"];
 

@@ -1,5 +1,3 @@
-console.log("Hello World");
+const startMenu = require("./menu");
 
-console.log("New Test");
-
-// Where all the code intersects and funcitons
+startMenu();
