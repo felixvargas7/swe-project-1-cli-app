@@ -1,3 +1,3 @@
-console.log("Hello World");
+const startMenu = require("./menu");
 
-console.log("New Test");
+startMenu();
